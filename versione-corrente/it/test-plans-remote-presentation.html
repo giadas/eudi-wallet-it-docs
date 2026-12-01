@@ -5,15 +5,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Matrice di Test per il Verificatore di Credenziali in Remoto &#8212; IT-Wallet Specifiche Tecniche</title>
+    <title>Matrice di Test per il Verificatore di Credenziali in Remoto &#8212; Specifiche Tecniche IT-Wallet</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs.css?v=6356115f" />
+    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs.css?v=adaf4dc5" />
     <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs-fonts.css?v=5c444340" />
     <link rel="stylesheet" type="text/css" href="_static/shared-ui/css/bootstrap-italia.min.css?v=b319c0cd" />
     <link rel="stylesheet" type="text/css" href="_static/shared-ui/css/ita.min.css?v=db8a8e6d" />
-    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs-overrides.css?v=b90024cc" />
+    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs-overrides.css?v=1137af0e" />
 
-    <script src="_static/documentation_options.js?v=af8558f3"></script>
+    <script src="_static/documentation_options.js?v=3c055680"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/translations.js?v=da26b4cc"></script>
@@ -25,7 +25,7 @@
     <link rel="index" title="Indice" href="genindex.html" />
     <link rel="search" title="Cerca" href="search.html" />
    
-  <meta name="description" content="IT-Wallet Specifiche Tecniche">
+  <meta name="description" content="Specifiche Tecniche IT-Wallet">
   <script>
     (function () {
       try {
@@ -35,8 +35,7 @@
         }
       } catch (error) {
         /* ignore storage errors */
-      }
-    })();
+      }})();
   </script>
   </head><body class="it-docs-body">
 <nav class="it-skip-links" aria-label="Skip links">
@@ -194,7 +193,7 @@
               <a href="index.html"
                  class="it-docs-brand-link text-decoration-none"
                  title="Home">
-                <h2 class="it-brand-title it-docs-header-site-title" id="header-site-title">IT-Wallet Specifiche Tecniche</h2>
+                <h2 class="it-brand-title it-docs-header-site-title" id="header-site-title">Specifiche Tecniche IT-Wallet</h2>
               </a>
             </div>
             <button class="custom-navbar-toggler d-lg-none it-docs-sidebar-toggler"
@@ -687,18 +686,18 @@
 <td><p>Il QR Code utilizza il livello di correzione Q richiesto.</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-78</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Test che la richiesta di Attestazione Wallet utilizzi la query DCQL standard.</p></td>
-<td><p>La richiesta di Attestazione Wallet utilizza correttamente la query DCQL standard.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che la richiesta di Wallet Instance Attestation (WIA) utilizzi la query DCQL standard.</p></td>
+<td><p>La richiesta di Wallet Instance Attestation (WIA) utilizza correttamente la query DCQL standard.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-79</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Verifica che il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non sia incluso nella query DCQL per l’Attestazione Wallet.</p></td>
-<td><p>Il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non è incluso nella query DCQL per l’Attestazione Wallet.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Verifica che il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non sia incluso nella query DCQL per l’Attestato dell'Istanza del Wallet (WIA).</p></td>
+<td><p>Il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non è incluso nella query DCQL per l’Attestato dell'Istanza del Wallet (WIA).</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-80</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Test che il parametro <code class="docutils literal notranslate"><span class="pre">vct_values</span></code> sia richiesto nella query DCQL per l’Attestazione Wallet.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che il parametro <code class="docutils literal notranslate"><span class="pre">vct_values</span></code> sia richiesto nella query DCQL per l’Attestato dell'Istanza del Wallet (WIA).</p></td>
 <td><p>Il parametro <code class="docutils literal notranslate"><span class="pre">vct_values</span></code> è correttamente richiesto nella query DCQL.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-81</p></td>
@@ -782,9 +781,9 @@
 <td><p>Il <code class="docutils literal notranslate"><span class="pre">client_metadata</span></code> è correttamente allineato con i metadati della Trust Chain.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-97</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Test che il Relying Party richieda l’Attestazione Wallet tramite DCQL.</p></td>
-<td><p>Il Relying Party richiede correttamente l’Attestazione Wallet usando la query DCQL.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che il Relying Party richieda l’Attestato dell'Istanza del Wallet (WIA) tramite DCQL.</p></td>
+<td><p>Il Relying Party richiede correttamente l’Attestato dell'Istanza del Wallet (WIA) usando la query DCQL.</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-98</p></td>
 <td><p>Formato Risposta di Errore</p></td>
@@ -797,9 +796,9 @@
 <td><p>La risposta di errore include i parametri error ed <code class="docutils literal notranslate"><span class="pre">error_description</span></code>.</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-100</p></td>
-<td><p>Presentazione Attestazione Wallet</p></td>
-<td><p>Test che il Relying Party richieda correttamente l’Attestazione Wallet all’istanza Wallet.</p></td>
-<td><p>Il Relying Party valuta correttamente l’Attestazione Wallet quando richiesta.</p></td>
+<td><p>Presentazione Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che il Relying Party richieda correttamente l’Attestato dell'Istanza del Wallet (WIA) all’istanza Wallet.</p></td>
+<td><p>Il Relying Party valuta correttamente l’Attestato dell'Istanza del Wallet (WIA) quando richiesta.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-101</p></td>
 <td><p>Array Presentazione</p></td>
@@ -871,6 +870,16 @@
 <td><p>Test che la Response URI restituisca una risposta di errore in caso di fallimento della validazione.</p></td>
 <td><p>La Response URI restituisce una risposta di errore quando i controlli di validazione falliscono.</p></td>
 </tr>
+<tr class="row-even"><td><p>RPR-115</p></td>
+<td><p>Identity Matching</p></td>
+<td><p>Test dell'Unique National Identifier Binding quando è presentato <code class="docutils literal notranslate"><span class="pre">personal_administrative_number</span></code> o <code class="docutils literal notranslate"><span class="pre">tax_id_code</span></code>.</p></td>
+<td><p>La Relying Party usa l'identificativo nazionale univoco come chiave primaria di identity matching prima della riconciliazione, come specificato in <a class="reference internal" href="identity-matching.html#identity-matching"><span class="std std-ref">Identity Matching e Identity Reconciliation</span></a> (<a class="reference internal" href="test-plans-credential-issuer.html#credential-issuer-testcases"><span class="std std-ref">CI_201</span></a>).</p></td>
+</tr>
+<tr class="row-odd"><td><p>RPR-116</p></td>
+<td><p>Identity Matching</p></td>
+<td><p>Test dell'Attribute-Based Binding quando un PID è presentato senza <code class="docutils literal notranslate"><span class="pre">personal_administrative_number</span></code>.</p></td>
+<td><p>La Relying Party confronta almeno <code class="docutils literal notranslate"><span class="pre">family_name</span></code>, <code class="docutils literal notranslate"><span class="pre">given_name</span></code>, <code class="docutils literal notranslate"><span class="pre">birth_date</span></code> (o <code class="docutils literal notranslate"><span class="pre">birthdate</span></code>) e <code class="docutils literal notranslate"><span class="pre">place_of_birth</span></code> dopo normalizzazione e NON DEVE completare il matching su un sottoinsieme che consentirebbe uno scambio di persona, come specificato in <a class="reference internal" href="identity-matching.html#identity-matching"><span class="std std-ref">Identity Matching e Identity Reconciliation</span></a> (<a class="reference internal" href="test-plans-credential-issuer.html#credential-issuer-testcases"><span class="std std-ref">CI_202</span></a>).</p></td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -880,8 +889,7 @@
         </main>
       </div>
 
-      <aside class="col-12 col-lg-3 it-docs-navscroll-col" aria-label="Secondary navigation">
-        <div class="it-docs-navscroll-sticky it-docs-menu-scroll">
+      <aside class="col-12 col-lg-3 it-docs-navscroll-col" aria-label="Secondary navigation"><div class="it-docs-navscroll-sticky it-docs-menu-scroll">
         </div>
       </aside>
     </div>
@@ -908,7 +916,7 @@
     </li>
   </ul>
 </nav><div class="it-docs-footer-meta">
-        <p class="it-docs-footer-details"><span class="it-docs-footer-detail">Version 1.4.5</span><span class="it-docs-footer-detail">Last updated 22/07/2026</span><span class="it-docs-footer-detail">
+        <p class="it-docs-footer-details"><span class="it-docs-footer-detail">Version 1.4.7</span><span class="it-docs-footer-detail">Last updated 01/12/2026</span><span class="it-docs-footer-detail">
             Sphinx 7.4.5
           </span></p>
       </div>

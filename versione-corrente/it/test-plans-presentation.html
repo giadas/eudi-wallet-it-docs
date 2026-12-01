@@ -5,15 +5,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>20.4.1.6. Matrice di Test per i Verificatori di Credenziali &#8212; IT-Wallet Specifiche Tecniche</title>
+    <title>20.4.1.6. Matrice di Test per i Verificatori di Credenziali &#8212; Specifiche Tecniche IT-Wallet</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs.css?v=6356115f" />
+    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs.css?v=adaf4dc5" />
     <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs-fonts.css?v=5c444340" />
     <link rel="stylesheet" type="text/css" href="_static/shared-ui/css/bootstrap-italia.min.css?v=b319c0cd" />
     <link rel="stylesheet" type="text/css" href="_static/shared-ui/css/ita.min.css?v=db8a8e6d" />
-    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs-overrides.css?v=b90024cc" />
+    <link rel="stylesheet" type="text/css" href="_static/eid-wallet-docs-overrides.css?v=1137af0e" />
 
-    <script src="_static/documentation_options.js?v=af8558f3"></script>
+    <script src="_static/documentation_options.js?v=3c055680"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/translations.js?v=da26b4cc"></script>
@@ -27,7 +27,7 @@
     <link rel="next" title="20.5. Specifica OpenAPI del Fornitore di Wallet PDND" href="appendix-oas-pdnd-wp.html" />
     <link rel="prev" title="20.4.1.5. Matrice dei Test per il Credential Issuer" href="test-plans-credential-issuer.html" />
    
-  <meta name="description" content="IT-Wallet Specifiche Tecniche">
+  <meta name="description" content="Specifiche Tecniche IT-Wallet">
   <script>
     (function () {
       try {
@@ -37,8 +37,13 @@
         }
       } catch (error) {
         /* ignore storage errors */
-      }
-    })();
+      }try {
+        if (localStorage.getItem("it-docs-navscroll-collapsed") === "1") {
+          document.documentElement.classList.add("it-docs-navscroll-collapsed");
+        }
+      } catch (error) {
+        /* ignore storage errors */
+      }})();
   </script>
   </head><body class="it-docs-body">
 <nav class="it-skip-links" aria-label="Skip links">
@@ -196,7 +201,7 @@
               <a href="index.html"
                  class="it-docs-brand-link text-decoration-none"
                  title="Home">
-                <h2 class="it-brand-title it-docs-header-site-title" id="header-site-title">IT-Wallet Specifiche Tecniche</h2>
+                <h2 class="it-brand-title it-docs-header-site-title" id="header-site-title">Specifiche Tecniche IT-Wallet</h2>
               </a>
             </div>
             <button class="custom-navbar-toggler d-lg-none it-docs-sidebar-toggler"
@@ -707,18 +712,18 @@
 <td><p>Il QR Code utilizza il livello di correzione Q richiesto.</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-78</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Test che la richiesta di Attestazione Wallet utilizzi la query DCQL standard.</p></td>
-<td><p>La richiesta di Attestazione Wallet utilizza correttamente la query DCQL standard.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che la richiesta di Wallet Instance Attestation (WIA) utilizzi la query DCQL standard.</p></td>
+<td><p>La richiesta di Wallet Instance Attestation (WIA) utilizza correttamente la query DCQL standard.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-79</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Verifica che il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non sia incluso nella query DCQL per l’Attestazione Wallet.</p></td>
-<td><p>Il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non è incluso nella query DCQL per l’Attestazione Wallet.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Verifica che il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non sia incluso nella query DCQL per l’Attestato dell'Istanza del Wallet (WIA).</p></td>
+<td><p>Il parametro <code class="docutils literal notranslate"><span class="pre">claims</span></code> non è incluso nella query DCQL per l’Attestato dell'Istanza del Wallet (WIA).</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-80</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Test che il parametro <code class="docutils literal notranslate"><span class="pre">vct_values</span></code> sia richiesto nella query DCQL per l’Attestazione Wallet.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che il parametro <code class="docutils literal notranslate"><span class="pre">vct_values</span></code> sia richiesto nella query DCQL per l’Attestato dell'Istanza del Wallet (WIA).</p></td>
 <td><p>Il parametro <code class="docutils literal notranslate"><span class="pre">vct_values</span></code> è correttamente richiesto nella query DCQL.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-81</p></td>
@@ -802,9 +807,9 @@
 <td><p>Il <code class="docutils literal notranslate"><span class="pre">client_metadata</span></code> è correttamente allineato con i metadati della Trust Chain.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-97</p></td>
-<td><p>Richiesta Attestazione Wallet</p></td>
-<td><p>Test che il Relying Party richieda l’Attestazione Wallet tramite DCQL.</p></td>
-<td><p>Il Relying Party richiede correttamente l’Attestazione Wallet usando la query DCQL.</p></td>
+<td><p>Richiesta Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che il Relying Party richieda l’Attestato dell'Istanza del Wallet (WIA) tramite DCQL.</p></td>
+<td><p>Il Relying Party richiede correttamente l’Attestato dell'Istanza del Wallet (WIA) usando la query DCQL.</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-98</p></td>
 <td><p>Formato Risposta di Errore</p></td>
@@ -817,9 +822,9 @@
 <td><p>La risposta di errore include i parametri error ed <code class="docutils literal notranslate"><span class="pre">error_description</span></code>.</p></td>
 </tr>
 <tr class="row-odd"><td><p>RPR-100</p></td>
-<td><p>Presentazione Attestazione Wallet</p></td>
-<td><p>Test che il Relying Party richieda correttamente l’Attestazione Wallet all’istanza Wallet.</p></td>
-<td><p>Il Relying Party valuta correttamente l’Attestazione Wallet quando richiesta.</p></td>
+<td><p>Presentazione Wallet Instance Attestation (WIA)</p></td>
+<td><p>Test che il Relying Party richieda correttamente l’Attestato dell'Istanza del Wallet (WIA) all’istanza Wallet.</p></td>
+<td><p>Il Relying Party valuta correttamente l’Attestato dell'Istanza del Wallet (WIA) quando richiesta.</p></td>
 </tr>
 <tr class="row-even"><td><p>RPR-101</p></td>
 <td><p>Array Presentazione</p></td>
@@ -890,6 +895,16 @@
 <td><p>Risposta di Errore di Validazione</p></td>
 <td><p>Test che la Response URI restituisca una risposta di errore in caso di fallimento della validazione.</p></td>
 <td><p>La Response URI restituisce una risposta di errore quando i controlli di validazione falliscono.</p></td>
+</tr>
+<tr class="row-even"><td><p>RPR-115</p></td>
+<td><p>Identity Matching</p></td>
+<td><p>Test dell'Unique National Identifier Binding quando è presentato <code class="docutils literal notranslate"><span class="pre">personal_administrative_number</span></code> o <code class="docutils literal notranslate"><span class="pre">tax_id_code</span></code>.</p></td>
+<td><p>La Relying Party usa l'identificativo nazionale univoco come chiave primaria di identity matching prima della riconciliazione, come specificato in <a class="reference internal" href="identity-matching.html#identity-matching"><span class="std std-ref">Identity Matching e Identity Reconciliation</span></a> (<a class="reference internal" href="test-plans-credential-issuer.html#credential-issuer-testcases"><span class="std std-ref">CI_201</span></a>).</p></td>
+</tr>
+<tr class="row-odd"><td><p>RPR-116</p></td>
+<td><p>Identity Matching</p></td>
+<td><p>Test dell'Attribute-Based Binding quando un PID è presentato senza <code class="docutils literal notranslate"><span class="pre">personal_administrative_number</span></code>.</p></td>
+<td><p>La Relying Party confronta almeno <code class="docutils literal notranslate"><span class="pre">family_name</span></code>, <code class="docutils literal notranslate"><span class="pre">given_name</span></code>, <code class="docutils literal notranslate"><span class="pre">birth_date</span></code> (o <code class="docutils literal notranslate"><span class="pre">birthdate</span></code>) e <code class="docutils literal notranslate"><span class="pre">place_of_birth</span></code> dopo normalizzazione e NON DEVE completare il matching su un sottoinsieme che consentirebbe uno scambio di persona, come specificato in <a class="reference internal" href="identity-matching.html#identity-matching"><span class="std std-ref">Identity Matching e Identity Reconciliation</span></a> (<a class="reference internal" href="test-plans-credential-issuer.html#credential-issuer-testcases"><span class="std std-ref">CI_202</span></a>).</p></td>
 </tr>
 </tbody>
 </table>
@@ -1217,19 +1232,19 @@
 <td><p>La struttura <code class="docutils literal notranslate"><span class="pre">deviceAuth</span></code> include <code class="docutils literal notranslate"><span class="pre">deviceSignature</span></code> richiesto per l'autenticazione.</p></td>
 </tr>
 <tr class="row-even"><td><p>PPR-061</p></td>
-<td><p>Inclusione Wallet Attestation</p></td>
-<td><p>Testare che l'Istanza del Wallet includa il Wallet Attestation quando richiesto.</p></td>
-<td><p>L'Istanza del Wallet include il Wallet Attestation quando richiesto dalla Relying Party.</p></td>
+<td><p>Inclusione Wallet Instance Attestation (WIA)</p></td>
+<td><p>Testare che l'Istanza del Wallet includa la Wallet Instance Attestation (WIA) quando richiesto.</p></td>
+<td><p>L'Istanza del Wallet include la Wallet Instance Attestation (WIA) quando richiesto dalla Relying Party.</p></td>
 </tr>
 <tr class="row-odd"><td><p>PPR-062</p></td>
 <td><p>Inclusione Claim AAL</p></td>
-<td><p>Testare che l'Istanza del Wallet includa il claim <code class="docutils literal notranslate"><span class="pre">aal</span></code> nel Wallet Attestation.</p></td>
-<td><p>L'Istanza del Wallet include il claim <code class="docutils literal notranslate"><span class="pre">aal</span></code> come disclosure nel Wallet Attestation.</p></td>
+<td><p>Testare che l'Istanza del Wallet includa il claim <code class="docutils literal notranslate"><span class="pre">aal</span></code> nella Wallet Instance Attestation (WIA).</p></td>
+<td><p>L'Istanza del Wallet include il claim <code class="docutils literal notranslate"><span class="pre">aal</span></code> come disclosure nella Wallet Instance Attestation (WIA).</p></td>
 </tr>
 <tr class="row-even"><td><p>PPR-063</p></td>
 <td><p>Bypass Consenso Utente</p></td>
-<td><p>Testare che l'Istanza del Wallet non richieda il consenso utente per il Wallet Attestation.</p></td>
-<td><p>L'Istanza del Wallet non richiede il consenso per gli attributi tecnici del Wallet Attestation.</p></td>
+<td><p>Testare che l'Istanza del Wallet non richieda il consenso utente per la Wallet Instance Attestation (WIA).</p></td>
+<td><p>L'Istanza del Wallet non richiede il consenso per gli attributi tecnici della Wallet Instance Attestation (WIA).</p></td>
 </tr>
 <tr class="row-odd"><td><p>PPR-064</p></td>
 <td><p>Condizioni di Terminazione Sessione</p></td>
@@ -1279,8 +1294,16 @@
         </main>
       </div>
 
-      <aside class="col-12 col-lg-3 it-docs-navscroll-col" aria-label="Secondary navigation">
-        <div class="it-docs-navscroll-sticky it-docs-menu-scroll"><nav class="navbar it-navscroll-wrapper navbar-expand-lg it-top-navscroll it-left-side it-docs-navscroll"
+      <aside class="col-12 col-lg-3 it-docs-navscroll-col" aria-label="Secondary navigation"><button type="button"
+                class="btn it-docs-navscroll-restore"
+                data-it-docs-navscroll-desktop-toggle
+                aria-controls="itDocsNavscroll"
+                aria-expanded="false"
+                aria-label="Show page contents">
+          <svg class="icon icon-sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path fill="currentColor" d="M14.6 17.2 9 11.6 14.6 6l.8.7-4.9 4.9 4.9 4.9z"/>
+</svg>
+        </button><div class="it-docs-navscroll-sticky it-docs-menu-scroll"><nav class="navbar it-navscroll-wrapper navbar-expand-lg it-top-navscroll it-left-side it-docs-navscroll"
      data-bs-navscroll
      aria-label="Page contents">
   <button class="custom-navbar-toggler"
@@ -1306,7 +1329,19 @@
     </div>
     <div class="menu-wrapper it-docs-menu-scroll">
       <div class="link-list-wrapper">
-        <h2 class="it-docs-nav-section-label">On this page</h2>
+        <div class="it-docs-navscroll-heading">
+          <h2 class="it-docs-nav-section-label">On this page</h2>
+          <button type="button"
+                  class="btn it-docs-navscroll-collapse-toggle"
+                  data-it-docs-navscroll-desktop-toggle
+                  aria-controls="itDocsNavscroll"
+                  aria-expanded="true"
+                  aria-label="Hide page contents">
+            <svg class="icon icon-sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path fill="currentColor" d="m9.8 17.2-.8-.7 4.9-4.9L9 6.7l.8-.7 5.6 5.6z"/>
+</svg>
+          </button>
+        </div>
         <div class="it-docs-local-toc">
           <ul>
 <li><a class="reference internal" href="#">20.4.1.6. Matrice di Test per i Verificatori di Credenziali</a><ul>
@@ -1347,7 +1382,7 @@
     </li>
   </ul>
 </nav><div class="it-docs-footer-meta">
-        <p class="it-docs-footer-details"><span class="it-docs-footer-detail">Version 1.4.5</span><span class="it-docs-footer-detail">Last updated 22/07/2026</span><span class="it-docs-footer-detail">
+        <p class="it-docs-footer-details"><span class="it-docs-footer-detail">Version 1.4.7</span><span class="it-docs-footer-detail">Last updated 01/12/2026</span><span class="it-docs-footer-detail">
             Sphinx 7.4.5
           </span></p>
       </div>
